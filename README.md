@@ -19,7 +19,9 @@
 
 ## Projects
 - [아카이브 기반 네트워킹 웹 앱 서비스 Nuvibe - FE](https://github.com/Team-Nuvibe/FE) <sub>(2025.12 ~ 2026.02)</sub>
-
+  - 프로필, 알림(앱 내 알림·FCM 푸시), 트라이브챗 홈, 스플래시 인트로 등 주요 화면 구현 및 공통 컴포넌트 개발
+- [한국투자증권 Open API를 활용한 웹 실시간 금융 상품 거래 시스템 - FE](https://github.com/j2nooh/open-trade-terminal-frontend) <sub>(2026.03 ~)</sub>
+  - Currently:  FE 구현을 중심으로 서비스 구조 설계 진행 중, 장기적으로 Full-Stack 개발과 AI 활용까지 확장 예정
 <br>
 
 ## Certifications
@@ -46,17 +48,20 @@
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=C%2B%2B&logoColor=white"/>
 </div>
 
+<br />
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=j2nooh)](https://github.com/j2nooh/github-readme-stats)
+<!-- [![j2nooh's GitHub stats](https://github-readme-stats.vercel.app/api?username=j2nooh)](https://github.com/j2nooh/github-readme-stats)
+[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=wisestorm02)](https://solved.ac/wisestorm02/) -->
 
 <br />
 
-## Contact
+<!-- ## Contact
 <p align="center">
   <a href="mailto:wisestorm01@gmail.com"><img src="https://img.shields.io/badge/wisestorm01@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
   <a href="https://velog.io/@wisestorm/"><img src="https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white"/></a>
   <a href="https://ntellie105.tistory.com/"><img src="https://img.shields.io/badge/Tistory-000000?style=flat-square&logo=tistory&logoColor=white"/></a>
 </p>
 
-<br>
+<br> -->
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=j2nooh)](https://github.com/j2nooh/github-readme-stats)
-[![j2nooh's GitHub stats](https://github-readme-stats.vercel.app/api?username=j2nooh)](https://github.com/j2nooh/github-readme-stats)
