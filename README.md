@@ -87,3 +87,31 @@
 </p>
 
 <br>
+
+## Contact
+
+<p>
+  <a href="mailto:wisestorm01@gmail.com">
+    <img src="https://img.shields.io/badge/Email-wisestorm01%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://velog.io/@wisestorm/">
+    <img src="https://img.shields.io/badge/Velog-wisestorm-20C997?style=flat-square&logo=velog&logoColor=white"/>
+  </a>
+</p>
+
+<br>
+
+## GitHub Stats
+
+<div align="center">
+  <img
+    src="https://github-readme-stats-sigma-five.vercel.app/api?username=j2nooh&amp;custom_title=j2nooh%27s%20GitHub%20Stats&amp;show_icons=true&amp;hide_border=true&amp;border_radius=12&amp;theme=transparent&amp;title_color=694A95&amp;text_color=24292F&amp;icon_color=6178AE&amp;ring_color=694A95&amp;bg_color=00000000&amp;v=2"
+    height="170"
+    alt="j2nooh's GitHub stats"
+  />
+  <img
+    src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=j2nooh&amp;layout=compact&amp;hide_border=true&amp;border_radius=12&amp;theme=transparent&amp;title_color=694A95&amp;text_color=24292F&amp;bg_color=00000000&amp;v=2"
+    height="170"
+    alt="j2nooh's Top Languages"
+  />
+</div>
