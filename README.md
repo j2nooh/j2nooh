@@ -27,7 +27,7 @@
 
 - [ECG-RoFA: A Robustness and Fairness Benchmark for ECG Foundation Models - AI/Benchmark](https://github.com/tria-lab/ecg-rofa) <sub>(2026.01 ~ 2026.08)</sub>
   - ECG Foundation Models의 Robustness 평가를 위해 noise 및 lead reduction 요소를 반영한 벤치마크 프로젝트 참여
-  - Lead reduction 메커니즘 구현 및 benchmark menu 개발
+  - Lead reduction 메커니즘 구현
   - Lead reduction, noise 평가 모듈과 전체 벤치마크 실행 흐름 연결
 
 - [한국투자증권 Open API 기반 실시간 금융 거래 시스템 - FE/BE](https://github.com/j2nooh/open-trade-terminal-frontend) <sub>(2026.08 예정)</sub>
