@@ -20,19 +20,31 @@
 ## Projects
 - [아카이브 기반 네트워킹 웹 앱 서비스 Nuvibe - FE](https://github.com/Team-Nuvibe/FE) <sub>(2025.12 ~ 2026.02)</sub>
   - 프로필, 알림(앱 내 알림·FCM 푸시), 트라이브챗 홈, 스플래시 인트로 등 주요 화면 구현 및 공통 컴포넌트 개발
-- [한국투자증권 Open API를 활용한 웹 실시간 금융 상품 거래 시스템 - FE](https://github.com/j2nooh/open-trade-terminal-frontend) <sub>(2026.03 ~)</sub>
-  - Currently:  FE 구현을 중심으로 서비스 구조 설계 진행 중, 장기적으로 Full-Stack 개발과 AI 활용까지 확장 예정
+
+- [나만의 핏(Fit)을 맞추는 대학생 맞춤형 대외활동·장학금 추천 및 이력 관리 플랫폼 FitMe - BE](https://github.com/hs05080508-dev/FitMe_back) <sub>(2026.06 ~ 2026.08)</sub>
+  - ERD 설계, 이력 탭 API 명세 설계 및 MVP 구현
+  - 지원 이력 관리 도메인을 중심으로 이력 생성, 조회, 수정 등 주요 API 개발 진행
+
+- [ECG-RoFA: A Robustness and Fairness Benchmark for ECG Foundation Models - AI/Benchmark](https://github.com/tria-lab/ecg-rofa) <sub>(2026.01 ~ 2026.08)</sub>
+  - ECG Foundation Models의 Robustness 평가를 위해 noise 및 lead reduction 요소를 반영한 벤치마크 프로젝트 참여
+  - Lead reduction 메커니즘 구현 및 benchmark menu 개발
+  - Lead reduction, noise 평가 모듈과 전체 벤치마크 실행 흐름 연결
+
+- [한국투자증권 Open API 기반 실시간 금융 거래 시스템 - FE/BE](https://github.com/j2nooh/open-trade-terminal-frontend) <sub>(2026.08 예정)</sub>
+  - 금융 Open API를 활용한 실시간 시세 조회 및 거래 기능 실험 프로젝트
+  - 초기에는 FE 구현과 서비스 구조 설계를 중심으로 진행하고, 추후 거래 관련 아이디어를 세부 프로젝트로 확장 예정
+
 <br>
 
 ## Certifications
-* ADSP (데이터 분석 준전문가) <sub>(2025.09.05)</sub>
+- ADsP (데이터 분석 준전문가) <sub>(2025.09.05)</sub>
 
 <br>
 
 ## Tech Stack
 
-<div>
-  <h3>Frontend</h3>
+<p><strong>Frontend</strong></p>
+<p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
@@ -40,28 +52,38 @@
   <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
-</div>
-
-<div>
-  <h3>Language</h3>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=C%2B%2B&logoColor=white"/>
-</div>
-
-<br />
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=j2nooh)](https://github.com/j2nooh/github-readme-stats)
-<!-- [![j2nooh's GitHub stats](https://github-readme-stats.vercel.app/api?username=j2nooh)](https://github.com/j2nooh/github-readme-stats)
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=wisestorm02)](https://solved.ac/wisestorm02/) -->
-
-<br />
-
-<!-- ## Contact
-<p align="center">
-  <a href="mailto:wisestorm01@gmail.com"><img src="https://img.shields.io/badge/wisestorm01@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
-  <a href="https://velog.io/@wisestorm/"><img src="https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white"/></a>
-  <a href="https://ntellie105.tistory.com/"><img src="https://img.shields.io/badge/Tistory-000000?style=flat-square&logo=tistory&logoColor=white"/></a>
 </p>
 
-<br> -->
+<p><strong>Backend</strong></p>
+<p>
+  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white"/>
+</p>
 
+<p><strong>Database</strong></p>
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+</p>
+
+<p><strong>AI / Research</strong></p>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ECG_Research-694A95?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Robustness_Benchmark-6178AE?style=flat-square"/>
+</p>
+
+<p><strong>Algorithm / Problem Solving</strong></p>
+<p>
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+</p>
+
+<p><strong>Tools</strong></p>
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
+</p>
+
+<br>
