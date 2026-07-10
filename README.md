@@ -30,9 +30,9 @@
   - Lead reduction 메커니즘 구현
   - Lead reduction, noise 평가 모듈과 전체 벤치마크 실행 흐름 연결
 
-- [한국투자증권 Open API 기반 실시간 금융 거래 시스템 - FE/BE](https://github.com/j2nooh/open-trade-terminal-frontend) <sub>(2026.08 예정)</sub>
-  - 금융 Open API를 활용한 실시간 시세 조회 및 거래 기능 실험 프로젝트
-  - 초기에는 FE 구현과 서비스 구조 설계를 중심으로 진행하고, 추후 거래 관련 아이디어를 세부 프로젝트로 확장 예정
+- [한국투자증권 Open API 기반 실시간 시세·백테스팅·AI 리포트 통합 트레이딩 플랫폼 - FE/BE](https://github.com/j2nooh/quant-trade-terminal-backend) <sub>(2026.07 ~ 진행중)</sub>
+  - KIS Open API 연동 실시간 시세 수집 파이프라인 및 백테스팅 엔진 설계·구현 (Spring Boot)
+  - 전략 시그널을 반영한 실시간 대시보드 및 AI 기반 종목 리포트 기능 개발 예정 (React + TypeScript)
 
 <br>
 
