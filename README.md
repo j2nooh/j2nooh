@@ -30,7 +30,7 @@
   - Lead reduction 메커니즘 구현
   - Lead reduction, noise 평가 모듈과 전체 벤치마크 실행 흐름 연결
   - robustness 평가를 위한 성능 지표 계산 로직 구현, 조건별 성능 저하량 비교 가능한 metric 체계 정비
-  - benchmark 결과의 label coverage, AUC 집계, metric validation 로직을 개선
+  - benchmark 결과의 label coverage, AUC 집계, metric validation 로직 개선
 
 - [한국투자증권 Open API 기반 실시간 시세·백테스팅·AI 리포트 통합 트레이딩 플랫폼 - FE/BE](https://github.com/j2nooh/quant-trade-terminal-backend) <sub>(2026.07 ~ 진행중)</sub>
   - KIS Open API 연동 실시간 시세 수집 파이프라인 및 백테스팅 엔진 설계·구현 (Spring Boot)
