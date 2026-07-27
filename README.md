@@ -19,7 +19,7 @@
 
 ## Projects
 - [아카이브 기반 네트워킹 웹 앱 서비스 Nuvibe - FE](https://github.com/Team-Nuvibe/FE) <sub>(2025.12 ~ 2026.02)</sub>
-  - 프로필, 알림(앱 내 알림·FCM 푸시), 트라이브챗 홈, 스플래시 인트로 등 주요 화면 구현 및 공통 컴포넌트 개발
+  - 프로필, 알림(앱 내 알림/FCM 푸시), 트라이브챗 홈, 스플래시 인트로 등 주요 화면 구현 및 공통 컴포넌트 개발
 
 - [나만의 핏(Fit)을 맞추는 대학생 맞춤형 대외활동·장학금 추천 및 이력 관리 플랫폼 FitMe - BE](https://github.com/hs05080508-dev/FitMe_back) <sub>(2026.06 ~ 2026.08)</sub>
   - ERD 설계, 이력 탭 API 명세 설계 및 MVP 구현
@@ -32,11 +32,10 @@
   - robustness 평가를 위한 성능 지표 계산 로직 구현, 조건별 성능 저하량 비교 가능한 metric 체계 정비
   - benchmark 결과의 label coverage, AUC 집계, metric validation 로직 개선
 
-- [한국투자증권 Open API 기반 실시간 시세·백테스팅·AI 리포트 통합 트레이딩 플랫폼 - FE/BE](https://github.com/j2nooh/quant-trade-terminal-backend) <sub>(2026.07 ~ 진행중)</sub>
-  - KIS Open API 연동 실시간 시세 수집 파이프라인 및 백테스팅 엔진 설계·구현 (Spring Boot)
-  - 전략 시그널을 반영한 실시간 대시보드 및 AI 기반 종목 리포트 기능 개발 예정 (React + TypeScript)
-
-<br>
+- [한국투자증권 Open API 기반 시세 조회, 백테스팅, AI 기반 전략 감사 리포트 통합 투자 분석 플랫폼 - FE/BE/AI](https://github.com/j2nooh/quant-trade-terminal-backend) <sub>(2026.07 ~ 진행중)</sub>
+  - Backend: Spring Boot 기반 KIS OAuth 인증, 현재가 조회, 일봉 가격 조회 API 구현 완료. 수익률 계산, 백테스팅 엔진 확장 예정
+  - Frontend: React + TypeScript 기반 가격 차트, 누적 수익률, 백테스트 결과, 전략 분석 대시보드 개발 예정
+  - AI: 수익률, 리스크, 벤치마크 지표 기반 전략 한계 분석 및 AI 감사 리포트 기능 개발 예정
 
 ## Certifications
 - ADsP (데이터 분석 준전문가) <sub>(2025.09.05)</sub>
