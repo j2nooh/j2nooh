@@ -107,7 +107,7 @@
 
 <div align="center">
   <img
-    src="https://github-readme-stats-sigma-five.vercel.app/api?username=j2nooh&amp;custom_title=j2nooh%27s%20GitHub%20Stats&amp;show_icons=true&amp;hide_border=true&amp;border_radius=12&amp;theme=transparent&amp;title_color=694A95&amp;text_color=24292F&amp;icon_color=6178AE&amp;ring_color=694A95&amp;bg_color=00000000&amp;v=2"
+    src="https://github-readme-stats-sigma-five.vercel.app/api?username=j2nooh&amp;custom_title=j2nooh%27s%20GitHub%20Stats&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;border_radius=12&amp;theme=transparent&amp;title_color=694A95&amp;text_color=24292F&amp;icon_color=6178AE&amp;ring_color=694A95&amp;bg_color=00000000&amp;v=2"
     height="170"
     alt="j2nooh's GitHub stats"
   />
