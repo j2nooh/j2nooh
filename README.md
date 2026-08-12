@@ -103,6 +103,7 @@
 
 <br>
 
+<!--
 ## GitHub Stats
 
 <div align="center">
@@ -117,3 +118,4 @@
     alt="j2nooh's Top Languages"
   />
 </div>
+-->
