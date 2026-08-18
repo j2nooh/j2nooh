@@ -19,25 +19,24 @@
 
 ## Projects
 - [아카이브 기반 네트워킹 웹 앱 서비스 Nuvibe - FE](https://github.com/Team-Nuvibe/FE) <sub>(2025.12 ~ 2026.02)</sub>
+  - Repo: [j2nooh/nuvibe_frontend](https://github.com/j2nooh/nuvibe_frontend) → [Team-Nuvibe/FE](https://github.com/Team-Nuvibe/FE)
   - 프로필, 알림(앱 내 알림/FCM 푸시), 트라이브챗 홈, 스플래시 인트로 등 주요 화면 구현 및 공통 컴포넌트 개발
 
-- [나만의 핏(Fit)을 맞추는 대학생 맞춤형 대외활동·장학금 추천 및 이력 관리 플랫폼 FitMe - BE](https://github.com/hs05080508-dev/FitMe_back) <sub>(2026.06 ~ 2026.08)</sub>
-  - ERD 설계, 이력 탭 API 명세 설계 및 MVP 구현
-  - 지원 이력 관리 도메인을 중심으로 이력 생성, 조회, 수정 등 주요 API 개발 진행
+- [나만의 핏(Fit)을 맞추는 대학생 맞춤형 대외활동/장학금 추천 및 이력 관리 플랫폼 FitMe - BE](https://github.com/hs05080508-dev/FitMe_back) <sub>(2026.06 ~ 2026.08)</sub>
+  - ERD 및 지원 이력 도메인 API 명세 설계, MVP 구현
+  - Spring Boot/JPA 기반 지원 이력 생성·조회·수정·삭제 API 개발 및 JWT 인증 연동
 
 - [ECG-RoFA: A Robustness and Fairness Benchmark for ECG Foundation Models - AI/Benchmark](https://github.com/tria-lab/ecg-rofa) <sub>(2026.01 ~ 2026.08)</sub>
-  - ECG Foundation Models의 Robustness 평가를 위해 noise 및 lead reduction 요소를 반영한 벤치마크 프로젝트 참여
-  - Lead reduction 메커니즘 구현
-  - Lead reduction, noise 평가 모듈과 전체 벤치마크 실행 흐름 연결
-  - robustness 평가를 위한 성능 지표 계산 로직 구현, 조건별 성능 저하량 비교 가능한 metric 체계 정비
-  - benchmark 결과의 label coverage, AUC 집계, metric validation 로직 개선
+  - ECG Foundation Models의 robustness 평가를 위한 noise 및 lead reduction 벤치마크 개발 참여
+  - Lead reduction 메커니즘 구현 및 noise·lead reduction 평가 모듈을 전체 benchmark pipeline과 연결
+  - 성능 지표 계산, label coverage, AUC 집계 및 metric validation 로직 개선
  
-- 한국투자증권 Open API 기반 시세 조회, 백테스팅, AI 기반 전략 감사 리포트 통합 투자 분석 플랫폼 - FE/BE/AI <sub>(2026.07 ~ 진행중)</sub>
+- 한국투자증권 Open API 기반 현금흐름 중심 개인 투자 분석 플랫폼 - FE/BE/AI <sub>(2026.07 ~ 진행 중)</sub>
   - Repo: [Backend](https://github.com/j2nooh/quant-trade-terminal-backend) / [Frontend](https://github.com/j2nooh/quant-trade-terminal-frontend)
-  - Backend: Spring Boot 기반 KIS OAuth 인증, 현재가 조회, 일봉 가격 조회, 수익률 계산 API 구현 완료. 백테스팅 엔진 확장 예정
-  - Frontend: React + TypeScript 기반 가격 차트, 누적 수익률, 백테스트 결과, 전략 분석 대시보드 개발 예정
-  - AI: 수익률, 리스크, 벤치마크 지표 기반 전략 한계 분석 및 AI 감사 리포트 기능 개발 예정
- 
+  - Spring Boot 기반 KIS Open API 연동 및 OAuth 인증, 국내 주식 시세 조회·수익률 계산 기능 구현
+  - 배당주·ETF의 배당·분배금 데이터를 기반으로 예상 현금흐름과 장기 변화 분석 기능 개발 예정
+  - ETF 구성 종목·섹터·중복도를 활용한 포트폴리오 분석과 투자 목표 기반 AI 분석·예측 기능으로 확장 예정
+  
 ## Certifications
 - ADsP (데이터 분석 준전문가) <sub>(2025.09.05)</sub>
 
@@ -61,24 +60,21 @@
   <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
   <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white"/>
-</p>
-
-<p><strong>Database</strong></p>
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white"/>
 </p>
 
 <p><strong>AI / Research</strong></p>
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ECG_Research-694A95?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Robustness_Benchmark-6178AE?style=flat-square"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
 </p>
 
-<p><strong>Algorithm / Problem Solving</strong></p>
+<p><strong>Database</strong></p>
 <p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 </p>
 
 <p><strong>Tools</strong></p>
