@@ -6,9 +6,11 @@
 
 ## Profile
 - 홍익대학교 컴퓨터공학과 <sub>(2024.03 ~)</sub>
-- Hongik UMC 9th FE (Web) Member <sub>(2025.09 ~ 2026.02)</sub>
-- Hongik UMC 10th FE (Web) 운영진 <sub>(2026.03 ~ 2026.08)</sub>
-- Hongik UMC 10th BE (Spring) Member <sub>(2026.03 ~ 2026.08)</sub>
+- Hongik UMC 9th FE <sub>(2025.09 ~ 2026.02)</sub>
+- Hongik UMC 10th FE 운영진 <sub>(2026.03 ~ 2026.08)</sub>
+- Hongik UMC 10th BE <sub>(2026.03 ~ 2026.08)</sub>
+- Hongik UMC 11th 운영진 <sub>(2026.09 ~)</sub>
+- 신촌 연합 IT 창업동아리 CEOS 24th FE <sub>(2026.09 ~)</sub>
 
 <br>
 
@@ -20,23 +22,31 @@
 ## Projects
 - [아카이브 기반 네트워킹 웹 앱 서비스 Nuvibe - FE](https://github.com/Team-Nuvibe/FE) <sub>(2025.12 ~ 2026.02)</sub>
   - Repo: [j2nooh/nuvibe_frontend](https://github.com/j2nooh/nuvibe_frontend) → [Team-Nuvibe/FE](https://github.com/Team-Nuvibe/FE)
-  - 프로필, 알림(앱 내 알림/FCM 푸시), 트라이브챗 홈, 스플래시 인트로 등 주요 화면 구현 및 공통 컴포넌트 개발
+  - 프로필·계정 관리 및 트라이브챗 주요 화면과 공통 UI 컴포넌트 구현
+  - 프로필·인증 관련 API 연동 및 전역 상태 동기화, 채팅 목록·읽음 상태 관리 로직 구현
+  - 알림 API 및 Firebase Cloud Messaging(FCM) 연동을 통한 푸시 알림·알림 센터 구현
+
+- [ECG-RoFA: A Robustness and Fairness Benchmark for ECG Foundation Models - AI/Benchmark](https://github.com/tria-lab/ecg-rofa) <sub>(2026.01 ~ 2026.08)</sub>
+  - ECG Foundation Models의 robustness 평가를 위한 noise 및 lead reduction 벤치마크 개발 참여
+  - Lead reduction 구현 및 benchmark pipeline 연동, AUC 집계·label coverage·metric validation 로직 개선
 
 - [나만의 핏(Fit)을 맞추는 대학생 맞춤형 대외활동/장학금 추천 및 이력 관리 플랫폼 FitMe - BE](https://github.com/hs05080508-dev/FitMe_back) <sub>(2026.06 ~ 2026.08)</sub>
   - ERD 및 지원 이력 도메인 API 명세 설계, MVP 구현
   - Spring Boot/JPA 기반 지원 이력 생성·조회·수정·삭제 API 개발 및 JWT 인증 연동
-
-- [ECG-RoFA: A Robustness and Fairness Benchmark for ECG Foundation Models - AI/Benchmark](https://github.com/tria-lab/ecg-rofa) <sub>(2026.01 ~ 2026.08)</sub>
-  - ECG Foundation Models의 robustness 평가를 위한 noise 및 lead reduction 벤치마크 개발 참여
-  - Lead reduction 메커니즘 구현 및 noise·lead reduction 평가 모듈을 전체 benchmark pipeline과 연결
-  - 성능 지표 계산, label coverage, AUC 집계 및 metric validation 로직 개선
+ 
+- [Peer Group 비교 기반 AI 금융 분석 서비스 Peerfolio - BE/AI](https://github.com/please-2000won/Backend) <sub>(2026.08 ~ 2026.09)</sub>
+  - Spring Security·JWT 기반 회원가입·로그인·로그아웃 및 SMTP 이메일 인증 구현
+  - 금융 프로필·자산 정보 저장·조회·수정 API 및 입력 검증 로직 구현
+  - 사용자 금융 데이터와 Peer 분석 결과를 활용한 OpenAI 기반 금융 챗봇 API 및 프롬프트 설계
+  - 챗봇 응답별 피드백 저장 API 및 중복 제출 방지 로직 구현
  
 - 한국투자증권 Open API 기반 현금흐름 중심 개인 투자 분석 플랫폼 - FE/BE/AI <sub>(2026.07 ~ 진행 중)</sub>
   - Repo: [Backend](https://github.com/j2nooh/quant-trade-terminal-backend) / [Frontend](https://github.com/j2nooh/quant-trade-terminal-frontend)
   - Spring Boot 기반 KIS Open API 연동 및 OAuth 인증, 국내 주식 시세 조회·수익률 계산 기능 구현
-  - 배당주·ETF의 배당·분배금 데이터를 기반으로 예상 현금흐름과 장기 변화 분석 기능 개발 예정
-  - ETF 구성 종목·섹터·중복도를 활용한 포트폴리오 분석과 투자 목표 기반 AI 분석·예측 기능으로 확장 예정
-  
+  - 배당 현금흐름·ETF 구성 분석 및 투자 목표 기반 AI 분석 기능으로 확장 진행 중
+
+<br>
+
 ## Certifications
 - ADsP (데이터 분석 준전문가) <sub>(2025.09.05)</sub>
 
