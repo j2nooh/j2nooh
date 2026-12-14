@@ -1,54 +1,75 @@
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:694A95,100:6178AE&height=220&section=header&text=j2nooh's%20GitHub&fontSize=60&fontColor=FDE8E4&fontAlign=50&fontAlignY=50" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:694A95,100:6178AE&height=220&section=header&text=j2nooh%27s%20GitHub&fontSize=60&fontColor=FDE8E4&fontAlign=50&fontAlignY=50" />
 </div>
 
 <br>
 
-## Profile
+## Education
+
 - 홍익대학교 컴퓨터공학과 <sub>(2024.03 ~)</sub>
-- Hongik UMC 9th FE <sub>(2025.09 ~ 2026.02)</sub>
+
+<br>
+
+## Activities
+
+- 신촌 연합 IT 창업동아리 CEOS 24th FE <sub>(2026.09 ~)</sub>
+- Hongik UMC 11th 운영진 <sub>(2026.09 ~)</sub>
 - Hongik UMC 10th FE 운영진 <sub>(2026.03 ~ 2026.08)</sub>
 - Hongik UMC 10th BE <sub>(2026.03 ~ 2026.08)</sub>
-- Hongik UMC 11th 운영진 <sub>(2026.09 ~)</sub>
-- 신촌 연합 IT 창업동아리 CEOS 24th FE <sub>(2026.09 ~)</sub>
+- Hongik UMC 9th FE <sub>(2025.09 ~ 2026.02)</sub>
 
 <br>
 
 ## Internships
-- Undergraduate Intern - Trustworthy Intelligence for Autonomous Systems (TRIA) Lab <sub>(2026.01 ~)</sub>
+
+- Undergraduate Intern — [Trustworthy Intelligence for Autonomous Systems (TRIA) Lab](https://tria-lab.org/en/) <sub>(2026.01 ~)</sub>
 
 <br>
 
 ## Projects
-- [아카이브 기반 네트워킹 웹 앱 서비스 Nuvibe - FE](https://github.com/Team-Nuvibe/FE) <sub>(2025.12 ~ 2026.02)</sub>
-  - Repo: [j2nooh/nuvibe_frontend](https://github.com/j2nooh/nuvibe_frontend) → [Team-Nuvibe/FE](https://github.com/Team-Nuvibe/FE)
-  - 프로필·계정 관리 및 트라이브챗 주요 화면과 공통 UI 컴포넌트 구현
-  - 프로필·인증 관련 API 연동 및 전역 상태 동기화, 채팅 목록·읽음 상태 관리 로직 구현
-  - 알림 API 및 Firebase Cloud Messaging(FCM) 연동을 통한 푸시 알림·알림 센터 구현
 
-- [ECG-RoFA: A Robustness and Fairness Benchmark for ECG Foundation Models - AI/Benchmark](https://github.com/tria-lab/ecg-rofa) <sub>(2026.01 ~ 2026.08)</sub>
-  - ECG Foundation Models의 robustness 평가를 위한 noise 및 lead reduction 벤치마크 개발 참여
-  - Lead reduction 구현 및 benchmark pipeline 연동, AUC 집계·label coverage·metric validation 로직 개선
+- 🎾 **[나에게 맞는 상대와 코트를 한 번에 연결하는 테니스 매칭 플랫폼 Rallit](https://github.com/Rallit/Rallit-FE)** — FE <sub>(2026.10 ~)</sub>
+  - 매치 생성 및 매칭 관련 사용자 흐름과 UI 구현
+  - 매칭 조건 입력 폼 및 상태 관리 로직 개발
+  - 공통 매치 조건 및 타입 분리를 통한 도메인 구조 개선
 
-- [나만의 핏(Fit)을 맞추는 대학생 맞춤형 대외활동/장학금 추천 및 이력 관리 플랫폼 FitMe - BE](https://github.com/hs05080508-dev/FitMe_back) <sub>(2026.06 ~ 2026.08)</sub>
-  - ERD 및 지원 이력 도메인 API 명세 설계, MVP 구현
-  - Spring Boot/JPA 기반 지원 이력 생성·조회·수정·삭제 API 개발 및 JWT 인증 연동
- 
-- [Peer Group 비교 기반 AI 금융 분석 서비스 Peerfolio - BE/AI](https://github.com/please-2000won/Backend) <sub>(2026.08 ~ 2026.09)</sub>
-  - Spring Security·JWT 기반 회원가입·로그인·로그아웃 및 SMTP 이메일 인증 구현
-  - 금융 프로필·자산 정보 저장·조회·수정 API 및 입력 검증 로직 구현
+<!--
+- 📈 **한국투자증권 Open API 기반 현금흐름 중심 개인 투자 분석 플랫폼** — FE/BE <sub>(2026.12 ~)</sub>
+  - React·TypeScript 및 Spring Boot 기반 풀스택 서비스 설계 및 개발
+  - 국내 주식·ETF 포트폴리오 관리 및 배당 현금흐름 분석 기능 개발 예정
+  - 서비스 설계부터 개발·테스트·배포까지 단계적으로 구현 예정
+-->
+
+- 💰 **[Peer Group 비교 기반 AI 금융 분석 서비스 Peerfolio](https://github.com/please-2000won/Backend)** — BE/AI <sub>(2026.08 ~ 2026.09)</sub>
+  - Spring Security·JWT 기반 사용자 인증 및 SMTP 이메일 인증 구현
+  - 금융 프로필·자산 정보 관리 API 및 입력 검증 로직 개발
   - 사용자 금융 데이터와 Peer 분석 결과를 활용한 OpenAI 기반 금융 챗봇 API 및 프롬프트 설계
-  - 챗봇 응답별 피드백 저장 API 및 중복 제출 방지 로직 구현
- 
-- 한국투자증권 Open API 기반 현금흐름 중심 개인 투자 분석 플랫폼 - FE/BE/AI <sub>(2026.07 ~ 진행 중)</sub>
-  - Repo: [Backend](https://github.com/j2nooh/quant-trade-terminal-backend) / [Frontend](https://github.com/j2nooh/quant-trade-terminal-frontend)
-  - Spring Boot 기반 KIS Open API 연동 및 OAuth 인증, 국내 주식 시세 조회·수익률 계산 기능 구현
-  - 배당 현금흐름·ETF 구성 분석 및 투자 목표 기반 AI 분석 기능으로 확장 진행 중
+  - 챗봇 응답별 피드백 저장 및 중복 제출 방지 로직 구현
+
+- 🎓 **[나만의 핏(Fit)을 맞추는 대학생 맞춤형 대외활동·장학금 추천 및 이력 관리 플랫폼 FitMe](https://github.com/hs05080508-dev/FitMe_back)** — BE <sub>(2026.06 ~ 2026.08)</sub>
+  - ERD 및 지원 이력 도메인 API 명세 설계
+  - Spring Boot·JPA 기반 지원 이력 CRUD API 개발
+  - JWT 인증 연동을 통한 사용자별 지원 이력 관리 기능 구현
+
+- 🫀 **[ECG-RoFA: A Robustness and Fairness Benchmark for ECG Foundation Models](https://github.com/tria-lab/ecg-rofa)** — AI/Benchmark <sub>(2026.01 ~)</sub>
+  - ECG Foundation Model의 강건성 평가를 위한 Noise 및 Lead Reduction 벤치마크 개발 참여
+  - Lead Reduction 로직 구현 및 벤치마크 파이프라인 연동
+  - AUC 집계·Label Coverage·Metric Validation 로직 개선
+  - 기존 직렬 처리 구조의 병렬화를 통한 벤치마크 실행 성능 최적화
+  - Agent 간 실험 조건의 일관성 및 평가 결과의 비교 가능성 확보를 위한 Agent-Friendly Benchmark 연구 진행 중
+
+- 🤝 **[아카이브 기반 네트워킹 웹 앱 서비스 Nuvibe](https://github.com/Team-Nuvibe/FE)** — FE <sub>(2025.12 ~ 2026.02)</sub>
+  - 프로필·계정 관리 및 트라이브챗 주요 화면과 재사용 가능한 공통 UI 컴포넌트 구현
+  - 프로필·인증 API 연동 및 전역 상태 동기화, 채팅 목록·읽음 상태 관리 로직 개발
+  - Firebase Cloud Messaging(FCM) 및 알림 API 연동을 통한 푸시 알림·알림 센터 구현
 
 <br>
 
 ## Certifications
-- ADsP (데이터 분석 준전문가) <sub>(2025.09.05)</sub>
+
+- SQLD (SQL 개발자) <sub>(2026.12.04)</sub>
+- ADsP (데이터분석 준전문가) <sub>(2025.09.05)</sub>
 
 <br>
 
@@ -101,6 +122,9 @@
 <p>
   <a href="mailto:wisestorm01@gmail.com">
     <img src="https://img.shields.io/badge/Email-wisestorm01%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/%EC%A7%84%EC%9A%B0-%ED%99%8D-1a5734342/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://velog.io/@wisestorm/">
     <img src="https://img.shields.io/badge/Velog-wisestorm-20C997?style=flat-square&logo=velog&logoColor=white"/>
